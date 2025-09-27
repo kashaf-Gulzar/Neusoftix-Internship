@@ -6,7 +6,7 @@ import 'package:my_first_project/onboarding.dart';
 void main() => runApp(
   DevicePreview(
     enabled: !kReleaseMode,
-    builder: (context) => MyApp(), // Wrap your app
+    builder: (context) => MyApp(), 
   ),
 );
 
